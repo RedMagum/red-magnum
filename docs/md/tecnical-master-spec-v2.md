@@ -19,6 +19,73 @@ This version supersedes earlier technical drafts and should be treated as the **
 
 ---
 
+## Core Narrative Mechanic: The Missing Sidearm
+
+### Overview
+Red Magnum believes that a **real hero must possess a sidearm**.
+
+Not for violence or gameplay advantage, but as a **symbol of legitimacy**.
+To Red, the sidearm represents official hero status in the same way a uniform or badge might.
+
+The world never explicitly confirms or denies this belief.
+
+---
+
+### Design Intent
+- The sidearm is **never obtainable**
+- The sidearm is **never an inventory item**
+- The sidearm is **never required to solve puzzles**
+- Its absence is **intentional and thematic**
+
+Red completes all heroic actions **without** the sidearm.
+
+---
+
+### Narrative Function
+The missing sidearm functions as:
+- A recurring comedic motif
+- A symbol of Red’s misunderstanding of heroism
+- A contrast between *action* and *certification*
+
+Authority figures consistently evaluate **outcomes**, not symbols.
+Red remains emotionally fixated on the symbol.
+
+---
+
+### Player Experience
+- The player is repeatedly led to expect the sidearm
+- The expectation is never fulfilled
+- The absence becomes part of the joke
+- The player understands the irony before Red does
+
+---
+
+### Implementation Constraints (Important)
+- Do not create mechanics related to weapons
+- Do not allow the player to acquire or use a gun
+- References to the sidearm should be limited to:
+  - dialogue
+  - environmental storytelling
+  - administrative language
+
+The sidearm exists only as an **idea**, not as a system.
+
+---
+
+### Endgame Resolution (High-Level)
+Late in the game, Red receives official certification.
+
+Documentation confirms:
+- All requirements have been met
+- A sidearm is **not required**
+
+This moment resolves the narrative tension without ever providing the symbol.
+
+The system moves on.
+Red does not.
+
+---
+
 ## 2. Canonical Scene Order (Locked)
 
 The game follows a strict, non-branching structure.
