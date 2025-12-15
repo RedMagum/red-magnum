@@ -59,6 +59,22 @@ No state change.
 
 ---
 
+### Safety Notice (Poster / Placard)
+A small laminated notice near the door, printed in overly official language.
+
+- LOOK: "They even regulate confidence."
+- USE: "I don’t need permission to be prepared."
+- TALK: "To a poster? No."
+
+Tone note:
+This is the first subtle hint that the system controls legitimacy and “approved” hero symbolism.
+
+Suggested text on the notice (background art):
+"REMINDER: SIDEARMS ARE ISSUED POST-CERTIFICATION.
+PRE-CERTIFIED PERSONNEL ARE AUTHORIZED TO OPERATE WITHOUT SIDEARM."
+
+---
+
 ### Bell
 - LOOK: “For assistance.”
 - USE: “No response.”
